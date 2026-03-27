@@ -1,7 +1,7 @@
 <h1 align="center">👾 Heizmei - Game Dev Student</h1>
 
 <p align="center">
-  🎮 Passionné de game dev | 🧠 Codeur en progression | 🚀 Epitech Student
+  🎮 Passionné de game dev | 🧠 Codeur en progression | 🚀 Gaming Campus- G.tech Student
 </p>
 
 <hr>
@@ -11,20 +11,7 @@
 <div style="display: flex; flex-direction: column; gap: 20px;">
 
   <div style="border: 1px solid #ccc; padding: 15px; border-radius: 10px;">
-    <h3>🧟 My Hunter</h3>
-    <p>
-      Projet inspiré d’un jeu de chasse / survie avec gestion de logique gameplay.
-      Focus sur la structure du code et les mécaniques en C.
-    </p>
-    <ul>
-      <li>Langage : C</li>
-      <li>Concept : chasse / interactions</li>
-      <li>Objectif : maîtrise des bases du moteur gameplay</li>
-    </ul>
-  </div>
-
-  <div style="border: 1px solid #ccc; padding: 15px; border-radius: 10px;">
-    <h3>🦆 Duck Hunt (CSFML)</h3>
+    <h3>🦆 My Hunter (CSFML)</h3>
     <p>
       Recréation du classique Duck Hunt en utilisant CSFML.
       Projet graphique réalisé à Epitech.
@@ -32,7 +19,8 @@
     <ul>
       <li>Langage : C</li>
       <li>Librairie : CSFML</li>
-      <li>Features : rendu graphique, gestion d'événements, gameplay arcade</li>
+      <li>Concept : duck hunt / interactions</li>
+      <li>Objectif : maîtrise des bases du moteur gameplay</li>     
     </ul>
   </div>
 
