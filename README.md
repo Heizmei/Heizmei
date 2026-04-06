@@ -1,4 +1,4 @@
-<h1 align="center">👾 Heizmei - Game Dev Student</h1>
+<h1 align="center">👾 Heizmei(Tom Marot) - Game Dev Student</h1>
 
 <p align="center">
   🎮 Passionné de game dev | 🧠 Codeur en progression | 🚀 Gaming Campus- G.tech Student
